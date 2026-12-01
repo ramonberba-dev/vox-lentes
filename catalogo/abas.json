@@ -32,12 +32,10 @@
    "categorias": [],
    "fixo": "ciclo",
    "texto": "Uma lente para cada hora do dia. Escolha a cor e monte o seu.",
-   "preco": 169,
-   "de": 199,
-   "aviso_preco": "Preço da Black até segunda, 30/11",
+   "preco": 239,
    "kit": {
     "nome": "As 4 cores do ciclo",
-    "preco": 500,
+    "preco": 699,
     "img": "../ciclo/quatro.jpg"
    },
    "cores": [
