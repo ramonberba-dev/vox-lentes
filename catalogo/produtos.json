@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-05T07:58:11-03:00",
+"atualizado": "2026-12-05T16:06:27-03:00",
 "abas": [
 {
 "id": "tshirts",
@@ -941,6 +941,78 @@
 "tamanhos": [
 "Sem Grau (Somente a armação)"
 ]
+},
+{
+"id": "385975852",
+"nome": "Vox Agnus",
+"url": "https://usevox.com.br/produtos/vox-agnus-19lcu/",
+"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/1-dbed763ad9fb572a0f17964945341211-1024-1024.webp",
+"preco": 229,
+"de": null,
+"estoque": 1,
+"tamanhos": [
+"Sem Grau (Somente a armação)"
+]
+},
+{
+"id": "385975869",
+"nome": "Vox Gemina",
+"url": "https://usevox.com.br/produtos/vox-gemina-1gnvh/",
+"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/1-93a2431fabf1008f3917964945451300-1024-1024.webp",
+"preco": 229,
+"de": null,
+"estoque": 1,
+"tamanhos": [
+"Sem Grau (Somente a armação)"
+]
+},
+{
+"id": "385975890",
+"nome": "Vox Magnificat",
+"url": "https://usevox.com.br/produtos/vox-magnificat-k8xjm/",
+"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/1-f13a2e601db40c269617964945587256-1024-1024.webp",
+"preco": 279,
+"de": null,
+"estoque": 1,
+"tamanhos": [
+"Sem Grau (Somente a armação)"
+]
+},
+{
+"id": "385975917",
+"nome": "Vox Ianua",
+"url": "https://usevox.com.br/produtos/vox-ianua-bdubx/",
+"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/1-00408473787979435f17964945725972-1024-1024.webp",
+"preco": 279,
+"de": null,
+"estoque": 1,
+"tamanhos": [
+"Sem Grau (Somente a armação)"
+]
+},
+{
+"id": "385975957",
+"nome": "Vox Fides",
+"url": "https://usevox.com.br/produtos/vox-fides-smvap/",
+"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/1-240e6bc906f6e43ad817964945953574-1024-1024.webp",
+"preco": 229,
+"de": null,
+"estoque": 1,
+"tamanhos": [
+"Sem Grau (Somente a armação)"
+]
+},
+{
+"id": "385975980",
+"nome": "Vox Mystica",
+"url": "https://usevox.com.br/produtos/vox-mystica-1tvki/",
+"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/1-d994c1caa4c7cbcf2b17964946066034-1024-1024.webp",
+"preco": 279,
+"de": null,
+"estoque": 1,
+"tamanhos": [
+"Sem Grau (Somente a armação)"
+]
 }
 ]
 },
@@ -1157,6 +1229,26 @@
 "img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-4ec0a72346ee66bb4c17905409928145-1024-1024.webp",
 "preco": 89,
 "de": 149.9,
+"estoque": 1,
+"tamanhos": []
+},
+{
+"id": "385975715",
+"nome": "Vox Fiat",
+"url": "https://usevox.com.br/produtos/vox-fiat-w0w32/",
+"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/1-21a8dd15f9e414cc8917964945225629-1024-1024.webp",
+"preco": 279,
+"de": null,
+"estoque": 1,
+"tamanhos": []
+},
+{
+"id": "385975943",
+"nome": "Vox Radix",
+"url": "https://usevox.com.br/produtos/vox-radix-1qb2p/",
+"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/1-f89826ffaac574b0f217964945841683-1024-1024.webp",
+"preco": 229,
+"de": null,
 "estoque": 1,
 "tamanhos": []
 }
