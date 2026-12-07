@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-07T05:45:41-03:00",
+"atualizado": "2026-12-07T19:18:33-03:00",
 "abas": [
 {
 "id": "tshirts",
@@ -259,11 +259,11 @@
 "nome": "Óculos de grau",
 "itens": [
 {
-"id": "372406649",
-"nome": "Vox Votum (Cristal)",
-"url": "https://usevox.com.br/produtos/vox-votum-cristal-dlt5o/",
-"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-fe92a5009df4f903d817913199985330-1024-1024.webp",
-"preco": 199,
+"id": "376120026",
+"nome": "Vox Tessera",
+"url": "https://usevox.com.br/produtos/vox-tessera-k4f7l/",
+"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/tessera-01-e929ce448e6b68b23217927628610391-1024-1024.webp",
+"preco": 229,
 "de": null,
 "estoque": 1,
 "tamanhos": [
@@ -271,10 +271,22 @@
 ]
 },
 {
-"id": "376116837",
-"nome": "Vox Ardens",
-"url": "https://usevox.com.br/produtos/vox-ardens-djt21/",
-"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/ardens-01-f5f7ddcf99829a2af817927621510133-1024-1024.webp",
+"id": "376119955",
+"nome": "Vox Columba",
+"url": "https://usevox.com.br/produtos/vox-columba-dk869/",
+"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/columba-01-553c8691629849102117927629527312-1024-1024.webp",
+"preco": 229,
+"de": null,
+"estoque": 1,
+"tamanhos": [
+"Sem Grau (Somente a armação)"
+]
+},
+{
+"id": "376119398",
+"nome": "Vox Laudes",
+"url": "https://usevox.com.br/produtos/vox-laudes-930s8/",
+"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/laudes-01-06e32f7a76bc26d5fb17927627059639-1024-1024.webp",
 "preco": 279,
 "de": null,
 "estoque": 1,
@@ -295,10 +307,10 @@
 ]
 },
 {
-"id": "376119398",
-"nome": "Vox Laudes",
-"url": "https://usevox.com.br/produtos/vox-laudes-930s8/",
-"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/laudes-01-06e32f7a76bc26d5fb17927627059639-1024-1024.webp",
+"id": "376116837",
+"nome": "Vox Ardens",
+"url": "https://usevox.com.br/produtos/vox-ardens-djt21/",
+"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/ardens-01-f5f7ddcf99829a2af817927621510133-1024-1024.webp",
 "preco": 279,
 "de": null,
 "estoque": 1,
@@ -307,23 +319,11 @@
 ]
 },
 {
-"id": "376119955",
-"nome": "Vox Columba",
-"url": "https://usevox.com.br/produtos/vox-columba-dk869/",
-"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/columba-01-553c8691629849102117927629527312-1024-1024.webp",
-"preco": 229,
-"de": null,
-"estoque": 1,
-"tamanhos": [
-"Sem Grau (Somente a armação)"
-]
-},
-{
-"id": "376120026",
-"nome": "Vox Tessera",
-"url": "https://usevox.com.br/produtos/vox-tessera-k4f7l/",
-"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/tessera-01-e929ce448e6b68b23217927628610391-1024-1024.webp",
-"preco": 229,
+"id": "372406649",
+"nome": "Vox Votum (Cristal)",
+"url": "https://usevox.com.br/produtos/vox-votum-cristal-dlt5o/",
+"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-fe92a5009df4f903d817913199985330-1024-1024.webp",
+"preco": 199,
 "de": null,
 "estoque": 1,
 "tamanhos": [
@@ -503,18 +503,6 @@
 "nome": "Selectus II",
 "url": "https://usevox.com.br/produtos/selectus-ii-3zy50/",
 "img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-738fb71ac0bdc787d417905426603035-1024-1024.webp",
-"preco": 199,
-"de": null,
-"estoque": 1,
-"tamanhos": [
-"Sem Grau (Somente a armação)"
-]
-},
-{
-"id": "329123677",
-"nome": "Prestige",
-"url": "https://usevox.com.br/produtos/prestige-1jwf9/",
-"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-1dd148cd17977af8ea17905426669517-1024-1024.webp",
 "preco": 199,
 "de": null,
 "estoque": 1,
