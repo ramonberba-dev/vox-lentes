@@ -1,23 +1,24 @@
 {
-"atualizado": "2026-12-09T15:13:43-03:00",
+"atualizado": "2026-12-10T04:46:53-03:00",
 "abas": [
 {
 "id": "tshirts",
 "nome": "T-shirts",
 "itens": [
 {
-"id": "323289895",
-"nome": "Tshirt Teresinha",
-"url": "https://usevox.com.br/produtos/tshirt-teresinha-hogp6/",
-"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/01-principal-8a5eabfea16160163c17956571953438-1024-1024.webp",
+"id": "352608038",
+"nome": "Tshirt VOX The Angel",
+"url": "https://usevox.com.br/produtos/tshirt-vox-davila-copia-1cmxa/",
+"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/01-principal-9ee7781f3a0dd35ff317956572371865-1024-1024.webp",
 "preco": 129,
 "de": null,
-"estoque": 20,
+"estoque": 9,
 "tamanhos": [
 "G",
 "GG",
 "M",
-"XGG"
+"P",
+"PP"
 ]
 },
 {
@@ -35,19 +36,18 @@
 ]
 },
 {
-"id": "352608038",
-"nome": "Tshirt VOX The Angel",
-"url": "https://usevox.com.br/produtos/tshirt-vox-davila-copia-1cmxa/",
-"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/01-principal-9ee7781f3a0dd35ff317956572371865-1024-1024.webp",
+"id": "323289895",
+"nome": "Tshirt Teresinha",
+"url": "https://usevox.com.br/produtos/tshirt-teresinha-hogp6/",
+"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/01-principal-8a5eabfea16160163c17956571953438-1024-1024.webp",
 "preco": 129,
 "de": null,
-"estoque": 9,
+"estoque": 20,
 "tamanhos": [
 "G",
 "GG",
 "M",
-"P",
-"PP"
+"XGG"
 ]
 },
 {
