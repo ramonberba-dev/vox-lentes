@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T16:22:42-03:00",
+"atualizado": "2026-12-18T19:56:59-03:00",
 "abas": [
 {
 "id": "tshirts",
@@ -1195,16 +1195,6 @@
 "img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-4ec0a72346ee66bb4c17905409928145-1024-1024.webp",
 "preco": 89,
 "de": 149.9,
-"estoque": 1,
-"tamanhos": []
-},
-{
-"id": "385975715",
-"nome": "Vox Fiat",
-"url": "https://usevox.com.br/produtos/vox-fiat-w0w32/",
-"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/1-21a8dd15f9e414cc8917964945225629-1024-1024.webp",
-"preco": 279,
-"de": null,
 "estoque": 1,
 "tamanhos": []
 },
