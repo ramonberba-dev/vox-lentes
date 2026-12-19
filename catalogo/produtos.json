@@ -1,23 +1,24 @@
 {
-"atualizado": "2026-12-19T14:45:40-03:00",
+"atualizado": "2026-12-19T17:43:18-03:00",
 "abas": [
 {
 "id": "tshirts",
 "nome": "T-shirts",
 "itens": [
 {
-"id": "323289895",
-"nome": "Tshirt Teresinha",
-"url": "https://usevox.com.br/produtos/tshirt-teresinha-hogp6/",
-"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/01-principal-8a5eabfea16160163c17956571953438-1024-1024.webp",
+"id": "352608038",
+"nome": "Tshirt VOX The Angel",
+"url": "https://usevox.com.br/produtos/tshirt-vox-davila-copia-1cmxa/",
+"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/01-principal-9ee7781f3a0dd35ff317956572371865-1024-1024.webp",
 "preco": 129,
 "de": null,
-"estoque": 20,
+"estoque": 9,
 "tamanhos": [
 "G",
 "GG",
 "M",
-"XGG"
+"P",
+"PP"
 ]
 },
 {
@@ -35,19 +36,18 @@
 ]
 },
 {
-"id": "352608038",
-"nome": "Tshirt VOX The Angel",
-"url": "https://usevox.com.br/produtos/tshirt-vox-davila-copia-1cmxa/",
-"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/01-principal-9ee7781f3a0dd35ff317956572371865-1024-1024.webp",
+"id": "323289895",
+"nome": "Tshirt Teresinha",
+"url": "https://usevox.com.br/produtos/tshirt-teresinha-hogp6/",
+"img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/01-principal-8a5eabfea16160163c17956571953438-1024-1024.webp",
 "preco": 129,
 "de": null,
-"estoque": 9,
+"estoque": 20,
 "tamanhos": [
 "G",
 "GG",
 "M",
-"P",
-"PP"
+"XGG"
 ]
 },
 {
@@ -1001,8 +1001,8 @@
 "nome": "Óculos de Sol Vox Turtle Crystal – Lente Polarizada",
 "url": "https://usevox.com.br/produtos/oculos-de-sol-vox-invictus-polarizado-copia-1jirm/",
 "img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-1012a58b84822c17bc17905426850719-1024-1024.webp",
-"preco": 89,
-"de": 179,
+"preco": 179,
+"de": null,
 "estoque": 2,
 "tamanhos": []
 },
@@ -1011,8 +1011,8 @@
 "nome": "Óculos de Sol VOX GARDEM",
 "url": "https://usevox.com.br/produtos/oculos-de-sol-altus-copia-3z1vb/",
 "img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-4f23676c54cb32d71e17905426803365-1024-1024.webp",
-"preco": 89,
-"de": 229,
+"preco": 229,
+"de": null,
 "estoque": 2,
 "tamanhos": []
 },
@@ -1021,8 +1021,8 @@
 "nome": "Óculos de sol Vox Nexus (Tartaruga)",
 "url": "https://usevox.com.br/produtos/oculos-de-sol-vox-nexus-tartaruga-1wz92/",
 "img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-e931b8c373bb1eb49217905438327424-1024-1024.webp",
-"preco": 89,
-"de": 149.9,
+"preco": 149.9,
+"de": null,
 "estoque": 5,
 "tamanhos": []
 },
@@ -1031,8 +1031,8 @@
 "nome": "Óculos de Sol Vox Aurora",
 "url": "https://usevox.com.br/produtos/oculos-de-sol-aurora-wohrj/",
 "img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-b15911666a85e8094f17905426935025-1024-1024.webp",
-"preco": 89,
-"de": 179,
+"preco": 179,
+"de": null,
 "estoque": 2,
 "tamanhos": []
 },
@@ -1041,8 +1041,8 @@
 "nome": "Óculos de Sol Havana– Lente Polarizada",
 "url": "https://usevox.com.br/produtos/oculos-de-sol-havana-lente-polarizada-8dsvk/",
 "img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-3110cf8a98e817be3717905438245757-1024-1024.webp",
-"preco": 89,
-"de": 179,
+"preco": 179,
+"de": null,
 "estoque": 4,
 "tamanhos": []
 },
@@ -1051,8 +1051,8 @@
 "nome": "Óculos de Sol Lummi",
 "url": "https://usevox.com.br/produtos/oculos-de-sol-lummi-guhti/",
 "img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-01dd0edb16de423f1717905518385142-1024-1024.webp",
-"preco": 89,
-"de": 199,
+"preco": 199,
+"de": null,
 "estoque": 3,
 "tamanhos": []
 },
@@ -1061,9 +1061,9 @@
 "nome": "Óculos de Sol VOX Catherine POLARIZADO",
 "url": "https://usevox.com.br/produtos/oculos-de-sol-vox-invictus-polarizado-copia-giqvz/",
 "img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-8da6c355f825acaafc17905533438242-1024-1024.webp",
-"preco": 89,
-"de": 199,
-"estoque": 2,
+"preco": 199,
+"de": null,
+"estoque": 1,
 "tamanhos": []
 },
 {
@@ -1071,8 +1071,8 @@
 "nome": "Óculos esportivo Speed",
 "url": "https://usevox.com.br/produtos/oculos-esportivo-speed-9n941/",
 "img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-51360c71ae163f55d617905539908722-1024-1024.webp",
-"preco": 89,
-"de": 149,
+"preco": 149,
+"de": null,
 "estoque": 8,
 "tamanhos": [
 "Azul",
@@ -1086,8 +1086,8 @@
 "nome": "Óculos de Sol Luxor",
 "url": "https://usevox.com.br/produtos/oculos-de-sol-luxor-1ltk8/",
 "img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-69e4b4c6367be91d8817905518619870-1024-1024.webp",
-"preco": 89,
-"de": 179,
+"preco": 179,
+"de": null,
 "estoque": 1,
 "tamanhos": []
 },
@@ -1096,8 +1096,8 @@
 "nome": "Óculos de sol Visio Blue Polarizado",
 "url": "https://usevox.com.br/produtos/oculos-de-sol-visio-blue-polarizado-vqkzq/",
 "img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-1c6d2bdd5c7bbf1e4217905426376086-1024-1024.webp",
-"preco": 89,
-"de": 179,
+"preco": 179,
+"de": null,
 "estoque": 1,
 "tamanhos": []
 },
@@ -1106,8 +1106,8 @@
 "nome": "Óculos de sol Vox Nexus (Castanho e Preto)",
 "url": "https://usevox.com.br/produtos/oculos-de-sol-vox-nexus-castanho-e-preto/",
 "img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-a0642b605c636556ce17905535600381-1024-1024.webp",
-"preco": 89,
-"de": 149.9,
+"preco": 149.9,
+"de": null,
 "estoque": 3,
 "tamanhos": []
 },
@@ -1116,8 +1116,8 @@
 "nome": "Óculos esportivos VOX St. JHON",
 "url": "https://usevox.com.br/produtos/oculos-esportivos-vox-st-jhon/",
 "img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-e34aa80eb819cb765f17905541618186-1024-1024.webp",
-"preco": 89,
-"de": 179.9,
+"preco": 179.9,
+"de": null,
 "estoque": 30,
 "tamanhos": [
 "Branco Degradê Rosa/verde",
@@ -1133,8 +1133,8 @@
 "nome": "Óculos de Sol Vox Core",
 "url": "https://usevox.com.br/produtos/oculos-de-sol-vox-core/",
 "img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-41e2770e83a1d8dc7817905530379260-1024-1024.webp",
-"preco": 89,
-"de": 159.9,
+"preco": 159.9,
+"de": null,
 "estoque": 2,
 "tamanhos": []
 },
@@ -1143,8 +1143,8 @@
 "nome": "Vox Canaã",
 "url": "https://usevox.com.br/produtos/vox-canaa-1v827/",
 "img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-7502996d4eb7405bf217905399459467-1024-1024.webp",
-"preco": 89,
-"de": 179,
+"preco": 179,
+"de": null,
 "estoque": 1,
 "tamanhos": []
 },
@@ -1153,8 +1153,8 @@
 "nome": "Vox Stella Maris",
 "url": "https://usevox.com.br/produtos/vox-stella-maris-1112f/",
 "img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-286702e555bed3998717905421237666-1024-1024.webp",
-"preco": 89,
-"de": 179,
+"preco": 179,
+"de": null,
 "estoque": 1,
 "tamanhos": []
 },
@@ -1163,8 +1163,8 @@
 "nome": "Vox Candor",
 "url": "https://usevox.com.br/produtos/vox-candor-typ92/",
 "img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-f7fba0813fe3f1882117905401023151-1024-1024.webp",
-"preco": 89,
-"de": 179,
+"preco": 179,
+"de": null,
 "estoque": 1,
 "tamanhos": []
 },
@@ -1173,8 +1173,8 @@
 "nome": "Vox Via",
 "url": "https://usevox.com.br/produtos/vox-via-50e72/",
 "img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-71797e37c170bf8a8517905438059017-1024-1024.webp",
-"preco": 89,
-"de": 179,
+"preco": 179,
+"de": null,
 "estoque": 1,
 "tamanhos": []
 },
@@ -1183,8 +1183,8 @@
 "nome": "Vox Cedrus",
 "url": "https://usevox.com.br/produtos/vox-cedrus-kpmis/",
 "img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-1bcd6cb238d09c6dc217905401138527-1024-1024.webp",
-"preco": 89,
-"de": 179,
+"preco": 179,
+"de": null,
 "estoque": 1,
 "tamanhos": []
 },
@@ -1193,8 +1193,8 @@
 "nome": "Vox Nexus (Preto)",
 "url": "https://usevox.com.br/produtos/vox-nexus-preto-14sai/",
 "img": "https://acdn-us.mitiendanube.com/stores/006/185/693/products/source-4ec0a72346ee66bb4c17905409928145-1024-1024.webp",
-"preco": 89,
-"de": 149.9,
+"preco": 149.9,
+"de": null,
 "estoque": 1,
 "tamanhos": []
 },
